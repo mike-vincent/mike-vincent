@@ -2,7 +2,7 @@
 
 ## About Mike
 
-Software engineer at [PwC](https://www.pwc.com) in Los Angeles, working on payments, banking, and infrastructure.
+Staff Software Engineer in Los Angeles (Lead Senior Software Engineer at [PwC](https://www.pwc.com)). AI/ML platform, distributed backend, Kubernetes, and payments engineer — built production AI, hybrid search, and multi-cloud systems for Capital One, Discover, Fannie Mae, Lockheed Martin, and U.S. transit agencies.
 
 ## LinkedIn
 
